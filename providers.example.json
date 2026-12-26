@@ -1,0 +1,11 @@
+{
+  "local": {
+    "url": "http://127.0.0.1:11434/v1/chat/completions",
+    "models": ["your-local-model"]
+  },
+  "cloud": {
+    "url": "https://api.example.com/v1/chat/completions",
+    "models": ["your-cloud-model", "another-model"],
+    "keyEnv": "THREESOME_KEY_CLOUD"
+  }
+}

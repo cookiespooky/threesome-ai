@@ -1,0 +1,22 @@
+# Private conversations, attachments and provider settings
+data/
+sessions/
+trash/
+probe/
+settings.json
+providers.json
+*.jsonl
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# Local tools and generated archives
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+dist/

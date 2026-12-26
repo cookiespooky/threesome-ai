@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threesome with models</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><span class="trio" aria-hidden="true"><i></i><i></i><i></i></span>Threesome<small>with models</small></div>
+  <button id="new" class="new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New chat</button>
+  <nav id="list" aria-label="Chat history"></nav>
+  <section id="limits" aria-label="Remaining limits"></section>
+</aside>
+<div id="shade"></div>
+<main>
+  <header>
+    <button id="menu" class="icon" aria-label="Chat history"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <h1 id="title"></h1>
+    <div id="usage" aria-label="Tokens spent in this chat"></div>
+  </header>
+  <div id="feed"><div id="messages" class="column"></div></div>
+  <footer class="column">
+    <div id="status" role="status" aria-live="polite"></div>
+    <form id="box">
+      <div id="chips"></div>
+      <textarea id="text" rows="1" aria-label="Message"></textarea>
+      <div class="tools">
+        <button type="button" id="attach" class="icon" title="Attach files" aria-label="Attach files"><svg viewBox="0 0 24 24"><path d="M20 11.5l-8.2 8.2a5.2 5.2 0 0 1-7.4-7.4l8.6-8.5a3.5 3.5 0 0 1 4.9 4.9l-8.5 8.5a1.7 1.7 0 0 1-2.5-2.4l7.6-7.6"/></svg></button>
+        <input type="file" id="file" multiple hidden>
+        <button type="button" class="pick" data-menu="participants" aria-haspopup="dialog"></button>
+        <button type="button" class="pick" data-menu="mode"></button>
+        <button type="button" class="pick" data-menu="access"></button>
+        <span class="gap"></span>
+        <button type="button" id="stop" class="round stop" title="Stop" aria-label="Stop" hidden><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg></button>
+        <button type="submit" id="send" class="round" title="Send (Enter)" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+      <div id="popup" role="menu" hidden></div>
+    </form>
+  </footer>
+</main>
+<dialog id="people" aria-labelledby="peopleTitle">
+  <form id="roster">
+    <h2 id="peopleTitle">Participants</h2>
+    <p>Each model gets the chat history and supported attachments. Use a different name for each participant. New chats start with this list.</p>
+    <div id="members"></div>
+    <button id="addMember" type="button">+ Add model</button>
+    <p>For local or cloud text models, configure <code>data/providers.json</code> and restart the server. These models cannot edit files.</p>
+    <p id="peopleError" role="alert"></p>
+    <div class="actions">
+      <button type="button" id="cancelPeople">Cancel</button>
+      <button type="submit" id="savePeople">Save participants</button>
+    </div>
+  </form>
+</dialog>
+<div id="drop" hidden>Drop files to share them with the chat</div>
+<script src="app.js"></script>
+<script src="participants.js"></script>
+</body>
+</html>
